@@ -1,6 +1,6 @@
 Welcome to the Dumbells-N-Donuts wiki!
 
-[Dumbells-N-Donuts Live](http://dumbells-n-donuts.herokuapp.com/#/login)
+[Dumbells-N-Donuts Live](http://dumbells-n-donuts.herokuapp.com/#/)
 
 + [Mvp list](mvp-list)
 + [Schema](Schema)
